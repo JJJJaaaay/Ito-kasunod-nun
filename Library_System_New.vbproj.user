@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddStudent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="borrow_book.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChangePass.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="edit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="edit_book.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="history.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LibraryAdmin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoadingScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="log.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ModernButton.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="return_book.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="return_books.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RoundPictureBox.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="RoundTextBox.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="superadmin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="user.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="booksDataSet.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet10.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet11.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet12.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet13.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet14.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet15.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet16.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet17.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet18.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet3.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet4.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet5.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet6.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet7.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet8.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="booksDataSet9.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="LAST_INVENTORYDataSet.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="LAST_INVENTORYDataSet1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Update="published.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+</Project>
